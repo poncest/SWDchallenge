@@ -31,8 +31,8 @@
 | ![](Ex_009/img/Ex_009.png "September Excercise") |
 | [Nov<br>tell a story of change](https://github.com/poncest/SWDchallenge/tree/main/2026/11_Nov) |
 | ![](11_Nov/img/11_Nov.png "November 2026") |
-|  |
-|  |
+| [Dec<br>borrow a chart from another industry (ternary plot, from geology)](https://github.com/poncest/SWDchallenge/tree/main/2026/12_Dec) |
+| ![](12_Dec/img/12_Dec.png "December") |
 |  |
 |  |
 |  |
