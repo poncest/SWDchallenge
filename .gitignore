@@ -77,3 +77,7 @@ R/.DS_Store
 
 
 _scratch/
+
+# Third-party data kept out of Git: see DATA.md
+/2025/01_Jan/goodreads_reviews_full.csv
+/2025/01_Jan/librarything_reviews_full.csv
